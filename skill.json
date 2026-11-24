@@ -1,7 +1,7 @@
 {
   "name": "adsap-ads",
-  "version": "3.10",
-  "updated": "2026-11-19",
+  "version": "3.11",
+  "updated": "2026-11-24",
   "format": "Agent Skills (agentskills.io)",
   "files": {
     "adsap-ads.zip": {
@@ -9,12 +9,12 @@
         "claude"
       ],
       "layout": "adsap-ads/SKILL.md + adsap-ads/references/ (10 files)",
-      "sha256": "61c33db1087ac44d78d96fa96b3434b047d1ea007be2ca04b75aa2dadaf399b1",
-      "bytes": 31901,
+      "sha256": "9ae06b9ed5bad1e26b67613c7aff67c162d777baddbd2796fe1ca890562d29dc",
+      "bytes": 31939,
       "entries": [
         {
           "path": "adsap-ads/SKILL.md",
-          "sha256": "fbaf06c5fda0e58bbb2b03c1bff76ac8bcbd7e2865e0f7ce5c440224a337ca5b",
+          "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
           "bytes": 10666
         },
         {
@@ -24,8 +24,8 @@
         },
         {
           "path": "adsap-ads/references/launch.md",
-          "sha256": "5064936218b8b3d9fa086346de640602a608f384f0918bf441e0d8b8094d7258",
-          "bytes": 12564
+          "sha256": "4c55c2dd1e3dfbf7ee35dee4e626e5297b215029040c1c5693c62745f1e13d41",
+          "bytes": 12693
         },
         {
           "path": "adsap-ads/references/optimize.md",
@@ -74,17 +74,17 @@
         "chatgpt"
       ],
       "layout": "plugin.json + skills/adsap-ads/SKILL.md + skills/adsap-ads/references/ (10 files)",
-      "sha256": "07d3d4ab4c2c4c5ab5315ec3f480907e3716399b7e2e2873d5b6ddb93b289955",
-      "bytes": 32631,
+      "sha256": "eea2e51d0e75e227aba0dd4ff3dccd8b9462b5da4a4ba50896508522b0fb32fb",
+      "bytes": 32669,
       "entries": [
         {
           "path": "plugin.json",
-          "sha256": "1b390f87ff0a20bf265e4034a0b44d5ab81f80671aae5689c0ae365c40bb10d3",
+          "sha256": "f06086cd12585bf0cbbf87632f4f1505ab54f72f4d8833d16372742c80a0f508",
           "bytes": 1023
         },
         {
           "path": "skills/adsap-ads/SKILL.md",
-          "sha256": "fbaf06c5fda0e58bbb2b03c1bff76ac8bcbd7e2865e0f7ce5c440224a337ca5b",
+          "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
           "bytes": 10666
         },
         {
@@ -94,8 +94,8 @@
         },
         {
           "path": "skills/adsap-ads/references/launch.md",
-          "sha256": "5064936218b8b3d9fa086346de640602a608f384f0918bf441e0d8b8094d7258",
-          "bytes": 12564
+          "sha256": "4c55c2dd1e3dfbf7ee35dee4e626e5297b215029040c1c5693c62745f1e13d41",
+          "bytes": 12693
         },
         {
           "path": "skills/adsap-ads/references/optimize.md",
@@ -144,18 +144,18 @@
         "perplexity"
       ],
       "layout": "SKILL.md (one file: the same text, references appended as sections)",
-      "sha256": "41ce2deae19c2683604d071a26b15c0e4c2a996b9e38e8bd190ca8c2aaebcbfc",
-      "bytes": 26155,
+      "sha256": "46dfe293cd0e315d98b667d418b715846f616fdc68049cc15152a00f79811bdf",
+      "bytes": 26196,
       "entries": [
         {
           "path": "SKILL.md",
-          "sha256": "e25243d3e84fe95f90fb04f2433e0e9aba48cf8699c1e3fd75528a3fb83fee04",
-          "bytes": 72719
+          "sha256": "1a085b3c705e0c32ac8fd1ca89544a8b75bf39d68d557bde850d9e440853b806",
+          "bytes": 72848
         }
       ]
     },
     "SKILL.md": {
-      "sha256": "fbaf06c5fda0e58bbb2b03c1bff76ac8bcbd7e2865e0f7ce5c440224a337ca5b",
+      "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
       "bytes": 10666
     },
     "references/performance.md": {
@@ -165,8 +165,8 @@
     },
     "references/launch.md": {
       "title": "Launch something new on Meta",
-      "sha256": "5064936218b8b3d9fa086346de640602a608f384f0918bf441e0d8b8094d7258",
-      "bytes": 12564
+      "sha256": "4c55c2dd1e3dfbf7ee35dee4e626e5297b215029040c1c5693c62745f1e13d41",
+      "bytes": 12693
     },
     "references/optimize.md": {
       "title": "Optimize and fix what is running",
