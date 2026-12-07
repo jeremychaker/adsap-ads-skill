@@ -6,7 +6,7 @@ A `SKILL.md` hub plus ten reference files in `references/`, one per job (perform
 
 | | |
 |---|---|
-| Version | 3.11, updated 24 November 2026 |
+| Version | 3.12, updated 7 December 2026 |
 | Connector address | `https://mcp.adsap.ai/mcp` |
 | Setup guide | [adsap.ai/docs/guides/ai-copilot/setup](https://adsap.ai/docs/guides/ai-copilot/setup) |
 | Skill page | [adsap.ai/skills/adsap-ads](https://adsap.ai/skills/adsap-ads) |

@@ -1,7 +1,7 @@
 {
   "name": "adsap-ads",
-  "version": "3.11",
-  "updated": "2026-11-24",
+  "version": "3.12",
+  "updated": "2026-12-07",
   "format": "Agent Skills (agentskills.io)",
   "files": {
     "adsap-ads.zip": {
@@ -9,13 +9,13 @@
         "claude"
       ],
       "layout": "adsap-ads/SKILL.md + adsap-ads/references/ (10 files)",
-      "sha256": "9ae06b9ed5bad1e26b67613c7aff67c162d777baddbd2796fe1ca890562d29dc",
-      "bytes": 31939,
+      "sha256": "61c78be9a3d6ff4229d8bda4a15d456f428b23e148d652df4e073b0f49a1a771",
+      "bytes": 31941,
       "entries": [
         {
           "path": "adsap-ads/SKILL.md",
-          "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
-          "bytes": 10666
+          "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+          "bytes": 10668
         },
         {
           "path": "adsap-ads/references/performance.md",
@@ -74,18 +74,18 @@
         "chatgpt"
       ],
       "layout": "plugin.json + skills/adsap-ads/SKILL.md + skills/adsap-ads/references/ (10 files)",
-      "sha256": "eea2e51d0e75e227aba0dd4ff3dccd8b9462b5da4a4ba50896508522b0fb32fb",
-      "bytes": 32669,
+      "sha256": "21e5669c199238e8a9cff1e56e034e3c49b26dc6ec99227ea5c55f6e6f7af270",
+      "bytes": 32673,
       "entries": [
         {
           "path": "plugin.json",
-          "sha256": "f06086cd12585bf0cbbf87632f4f1505ab54f72f4d8833d16372742c80a0f508",
+          "sha256": "0fd1712232cffaa2a7ffb24a8cff97a26ec0edb75b5449f20b9d483cf8d3537f",
           "bytes": 1023
         },
         {
           "path": "skills/adsap-ads/SKILL.md",
-          "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
-          "bytes": 10666
+          "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+          "bytes": 10668
         },
         {
           "path": "skills/adsap-ads/references/performance.md",
@@ -144,19 +144,19 @@
         "perplexity"
       ],
       "layout": "SKILL.md (one file: the same text, references appended as sections)",
-      "sha256": "46dfe293cd0e315d98b667d418b715846f616fdc68049cc15152a00f79811bdf",
-      "bytes": 26196,
+      "sha256": "a7d9946fd4186704e705fca33efcc7756063b628a93a3f912da7cc1b5ff8c96e",
+      "bytes": 26197,
       "entries": [
         {
           "path": "SKILL.md",
-          "sha256": "1a085b3c705e0c32ac8fd1ca89544a8b75bf39d68d557bde850d9e440853b806",
-          "bytes": 72848
+          "sha256": "1b19e0f2afaf769096999d202e39bee2e543e18feba7a0aed2fe38858990ab75",
+          "bytes": 72850
         }
       ]
     },
     "SKILL.md": {
-      "sha256": "7bfc2495f294334c45a6316d1a1f3cfc1fd208fdd01baef790662acac698584b",
-      "bytes": 10666
+      "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+      "bytes": 10668
     },
     "references/performance.md": {
       "title": "Performance check",
