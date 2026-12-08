@@ -1,7 +1,7 @@
 {
   "name": "adsap-ads",
-  "version": "3.12",
-  "updated": "2026-12-07",
+  "version": "3.13",
+  "updated": "2026-12-08",
   "format": "Agent Skills (agentskills.io)",
   "files": {
     "adsap-ads.zip": {
@@ -9,12 +9,12 @@
         "claude"
       ],
       "layout": "adsap-ads/SKILL.md + adsap-ads/references/ (10 files)",
-      "sha256": "61c78be9a3d6ff4229d8bda4a15d456f428b23e148d652df4e073b0f49a1a771",
-      "bytes": 31941,
+      "sha256": "8cdc571498e8cd0e101f8c1915b6be242a63f0bbf9b3659091837b8537142f9b",
+      "bytes": 32926,
       "entries": [
         {
           "path": "adsap-ads/SKILL.md",
-          "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+          "sha256": "9fb6ccaf5c65a50da485489f66831e56e1501ff6218d2429c90696aaf18f932c",
           "bytes": 10668
         },
         {
@@ -54,8 +54,8 @@
         },
         {
           "path": "adsap-ads/references/google-ads.md",
-          "sha256": "572e84c9757e9e11d88cc8d164c9dbdfb0c25f91671cf9ba27af1ba8fee7936a",
-          "bytes": 22244
+          "sha256": "24bc99b25703b8b937e5bd662483bdb15228dfcd863b9682618e247612b16652",
+          "bytes": 25219
         },
         {
           "path": "adsap-ads/references/troubleshooting.md",
@@ -74,17 +74,17 @@
         "chatgpt"
       ],
       "layout": "plugin.json + skills/adsap-ads/SKILL.md + skills/adsap-ads/references/ (10 files)",
-      "sha256": "21e5669c199238e8a9cff1e56e034e3c49b26dc6ec99227ea5c55f6e6f7af270",
-      "bytes": 32673,
+      "sha256": "99f03bb1e6c13c20ff9e79e19ad1b4b877562c027cf921c8d242a73cd61ad1a6",
+      "bytes": 33657,
       "entries": [
         {
           "path": "plugin.json",
-          "sha256": "0fd1712232cffaa2a7ffb24a8cff97a26ec0edb75b5449f20b9d483cf8d3537f",
+          "sha256": "93b2405ae37b84b9878c9611a3ab9358dd46e2ccee55d45ca26454803eaa5580",
           "bytes": 1023
         },
         {
           "path": "skills/adsap-ads/SKILL.md",
-          "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+          "sha256": "9fb6ccaf5c65a50da485489f66831e56e1501ff6218d2429c90696aaf18f932c",
           "bytes": 10668
         },
         {
@@ -124,8 +124,8 @@
         },
         {
           "path": "skills/adsap-ads/references/google-ads.md",
-          "sha256": "572e84c9757e9e11d88cc8d164c9dbdfb0c25f91671cf9ba27af1ba8fee7936a",
-          "bytes": 22244
+          "sha256": "24bc99b25703b8b937e5bd662483bdb15228dfcd863b9682618e247612b16652",
+          "bytes": 25219
         },
         {
           "path": "skills/adsap-ads/references/troubleshooting.md",
@@ -144,18 +144,18 @@
         "perplexity"
       ],
       "layout": "SKILL.md (one file: the same text, references appended as sections)",
-      "sha256": "a7d9946fd4186704e705fca33efcc7756063b628a93a3f912da7cc1b5ff8c96e",
-      "bytes": 26197,
+      "sha256": "202d69f4da0a8966cf4576e87419f90914deab65b0322eb9cda100da6de6c185",
+      "bytes": 27160,
       "entries": [
         {
           "path": "SKILL.md",
-          "sha256": "1b19e0f2afaf769096999d202e39bee2e543e18feba7a0aed2fe38858990ab75",
-          "bytes": 72850
+          "sha256": "126d6685d69aeca7940ff170531a5f4a21c904adea5f815320e8b7d3e156a979",
+          "bytes": 75825
         }
       ]
     },
     "SKILL.md": {
-      "sha256": "5bbd96fa2c5ba7a52ea4040bad10d5630896b7a552a82c0e538ea8daf7413bb6",
+      "sha256": "9fb6ccaf5c65a50da485489f66831e56e1501ff6218d2429c90696aaf18f932c",
       "bytes": 10668
     },
     "references/performance.md": {
@@ -195,8 +195,8 @@
     },
     "references/google-ads.md": {
       "title": "Google Ads: read, manage and create",
-      "sha256": "572e84c9757e9e11d88cc8d164c9dbdfb0c25f91671cf9ba27af1ba8fee7936a",
-      "bytes": 22244
+      "sha256": "24bc99b25703b8b937e5bd662483bdb15228dfcd863b9682618e247612b16652",
+      "bytes": 25219
     },
     "references/troubleshooting.md": {
       "title": "Troubleshooting and error codes",
